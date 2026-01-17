@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1759281415 source:c:\praktikum struktur data\praktikum3\main.cpp
+	"time.h"
+	<iostream>
+
+1759281481 c:\praktikum struktur data\praktikum3\time.h
+
+1759281800 source:c:\praktikum struktur data\praktikum3\time.cpp
+	"time.h"
+
